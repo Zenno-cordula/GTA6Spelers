@@ -56,6 +56,7 @@ namespace GTA6Spelers
             lstSpelers.Name = "lstSpelers";
             lstSpelers.Size = new Size(205, 244);
             lstSpelers.TabIndex = 1;
+            lstSpelers.SelectedIndexChanged += lstSpelers_SelectedIndexChanged;
             // 
             // lblSpelerDetails
             // 
